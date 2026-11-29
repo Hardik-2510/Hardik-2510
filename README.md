@@ -40,12 +40,12 @@ I'm a final-year Computer Engineering student and Software Developer passionate 
 
 Projects that showcase my work across software engineering, product development, and applied technology.
 
-| Project | Description | Technologies |
-| :-- | :-- | :-- |
-| **Insight** | A data analytics platform featuring dataset management, CSV parsing, data cleaning, and configurable data transformation workflows. | C# · ASP.NET Core · SQL |
-| **Grand Stay** | A desktop-based hotel management system with room management, reservations, guest operations, check-in/out, billing, and reporting. | C# · WinForms · SQL Server |
-| [**Varify – Product Options & Variant**](https://apps.shopify.com/varify-product-options-variant) | A real-world Shopify App Store product designed to help merchants enhance product customization and improve storefront shopping experiences through product options and variant selection. | Shopify · React · JavaScript |
-| **Eye C.A.R.E.** | An AI-powered diabetic retinopathy screening initiative focused on supporting early detection in rural communities using explainable AI. | Python · PyTorch · MATLAB |
+| Project | Description | Technologies | Status |
+| :-- | :-- | :-- | :-- |
+| **Insight** | A data analytics platform featuring dataset management, CSV parsing, data cleaning, and configurable data transformation workflows. | C# · ASP.NET Core · SQL | Open |
+| **Grand Stay** | A desktop-based hotel management system with room management, reservations, guest operations, check-in/out, billing, and reporting. | C# · WinForms · SQL Server | Close |
+| [**Varify – Product Options & Variant**](https://apps.shopify.com/varify-product-options-variant) | A real-world Shopify App Store product designed to help merchants enhance product customization and improve storefront shopping experiences through product options and variant selection. | Shopify · React · JavaScript | Close |
+| **Eye C.A.R.E.** | An AI-powered diabetic retinopathy screening initiative focused on supporting early detection in rural communities using explainable AI. | Python · PyTorch · MATLAB | Close |
 
 ---
 
