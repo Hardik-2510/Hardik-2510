@@ -42,6 +42,7 @@ Projects that showcase my work across software engineering, product development,
 
 | Project | Description | Technologies | Status |
 | :-- | :-- | :-- | :-- |
+| [**DevHub**](https://github.com/apps/devhub-hackyboy) | Automatically discovers and stars your own GitHub repositories so your full portfolio stays organized alongside the community projects you follow. | React/TypeScript · ASP.NET Core Web API · PostgreSQL · Entity Framework Core  | Close |
 | **Insight** | A data analytics platform featuring dataset management, CSV parsing, data cleaning, and configurable data transformation workflows. | C# · ASP.NET Core · SQL | Open |
 | **Grand Stay** | A desktop-based hotel management system with room management, reservations, guest operations, check-in/out, billing, and reporting. | C# · WinForms · SQL Server | Close |
 | [**Varify – Product Options & Variant**](https://apps.shopify.com/varify-product-options-variant) | A real-world Shopify App Store product designed to help merchants enhance product customization and improve storefront shopping experiences through product options and variant selection. | Shopify · React · JavaScript | Close |
