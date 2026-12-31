@@ -49,51 +49,44 @@ Projects that showcase my work across software engineering, product development,
 | **Eye C.A.R.E.** | An AI-powered diabetic retinopathy screening initiative focused on supporting early detection in rural communities using explainable AI. | Python · PyTorch · MATLAB | Close |
 
 ---
+ 
+## 💼 Technical Skills
+ 
+![C#](https://img.shields.io/badge/Code-C%23-239120?labelColor=555)
+![VB.NET](https://img.shields.io/badge/Code-VB.NET-512BD4?labelColor=555&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/Code-JavaScript-F7DF1E?labelColor=555&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Code-Python-3776AB?labelColor=555&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Code-Java-ED8B00?labelColor=555&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/Code-C-00599C?labelColor=555&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/Code-C++-00599C?labelColor=555&logo=cplusplus&logoColor=white)
+![PHP](https://img.shields.io/badge/Code-PHP-777BB4?labelColor=555&logo=php&logoColor=white)
+ 
+![.NET](https://img.shields.io/badge/Framework-.NET-512BD4?labelColor=555&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/Framework-ASP.NET_Core-512BD4?labelColor=555&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/Framework-React-61DAFB?labelColor=555&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Framework-Node.js-339933?labelColor=555&logo=nodedotjs&logoColor=white)
+![Shopify](https://img.shields.io/badge/Platform-Shopify-7AB55C?labelColor=555&logo=shopify&logoColor=white)
+![Android](https://img.shields.io/badge/Platform-Android-3DDC84?labelColor=555&logo=android&logoColor=white)
+ 
+![SQL Server](https://img.shields.io/badge/Database-SQL_Server-CC2927?labelColor=555)
+![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-4169E1?labelColor=555&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1?labelColor=555&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?labelColor=555&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57?labelColor=555&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Database-Firebase-FFCA28?labelColor=555&logo=firebase&logoColor=white)
+ 
+![PyTorch](https://img.shields.io/badge/AI-PyTorch-EE4C2C?labelColor=555&logo=pytorch&logoColor=white)
+![MATLAB](https://img.shields.io/badge/AI-MATLAB-0076A8?labelColor=555)
+![Power BI](https://img.shields.io/badge/Analytics-Power_BI-F2C811?labelColor=555)
+ 
+![Git](https://img.shields.io/badge/Tools-Git-F05032?labelColor=555&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/Tools-GitHub-181717?labelColor=555&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Tools-Docker-2496ED?labelColor=555&logo=docker&logoColor=white)
+![Figma](https://img.shields.io/badge/Tools-Figma-F24E1E?labelColor=555&logo=figma&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Tools-Cloudflare-F38020?labelColor=555&logo=cloudflare&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Tools-Visual_Studio-5C2D91?labelColor=555)
+ 
 
-## 🛠️ Tech Stack
-
-**Languages**
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![VB.NET](https://img.shields.io/badge/VB.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-**Frameworks & Platforms**
-
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-
-**Databases & Analytics**
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-**AI & Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 
 ---
 
@@ -116,27 +109,11 @@ Projects that showcase my work across software engineering, product development,
 
 ---
 
-## 🤝 Let's Connect
-
-<div align="center">
-
-I'm open to **collaborations**, **open-source contributions**, and **internship and full-time opportunities**.
-
-Let's connect, exchange ideas, and build something meaningful.
-
-<p>
-  <a href="https://hardik-developer.hardik25patel05.workers.dev/">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-Visit-4F46E5?style=for-the-badge" alt="Visit my portfolio" />
-  </a>
-  <a href="mailto:hardik2510@gmail.com">
-    <img src="https://img.shields.io/badge/📧_Email-Contact-D14836?style=for-the-badge" alt="Send me an email" />
-  </a>
-  <a href="https://www.linkedin.com/in/hardik-patel-0b3116287/">
-    <img src="https://img.shields.io/badge/💼_LinkedIn-Connect-0077B5?style=for-the-badge" alt="Connect on LinkedIn" />
-  </a>
-</p>
-
-</div>
+## 🤝 Connect with me:
+ 
+<a href="https://www.linkedin.com/in/hackyboy"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn" /></a>&nbsp;&nbsp;
+<a href="https://instagram.com/hardik_2510__"><img src="https://skillicons.dev/icons?i=instagram" width="44" alt="Instagram" /></a>&nbsp;&nbsp;
+<a href="mailto:hardik2510@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="Gmail" /></a>
 
 ---
 
